@@ -28,13 +28,13 @@
 price =75000;
 quantity =2;
 discount_percent = 20;
-total_order_amount_before_dicount = price*quantity;
-total_discount_amount =  ((discount_percent/100)*total_order_amount_before_dicount);
-total_order_amount = total_order_amount_before_dicount - total_discount_amount;
+total_order_amount_before_discount = price*quantity;
+total_discount_amount =  ((discount_percent/100)*total_order_amount_before_discount);
+total_order_amount = total_order_amount_before_discount - total_discount_amount;
 
 print("Order Summary");
 print("--------------------");
-print (f"Total Amount: ₹{total_order_amount_before_dicount:.2f}");
+print (f"Total Amount: ₹{total_order_amount_before_discount:.2f}");
 print (f"Discount ({discount_percent}%): ₹{total_discount_amount:.2f}");
 print (f"Final Amount: ₹{total_order_amount:.2f}");
 
